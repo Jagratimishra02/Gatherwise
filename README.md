@@ -172,16 +172,17 @@ The database tables are created automatically on first start.
 
 Add your screenshots here (login, events, booking, organiser dashboard, reports, GitHub Actions run, Azure portal).
 ## Screenshots
+## Screenshots
 
 | | |
 |---|---|
-| **Events page** | ![Events](docs/gatherwise%20Screenshot01.png) |
-| **AI chat assistant** | ![Chatbot](docs/gatherwise%20Screenshot02.png) |
-| **Login** | ![Login](docs/gatherwise%20Screenshot03.png) |
-| **Participant: My bookings** | ![My bookings](docs/gatherwise%20Screenshot04.png) |
-| **Organiser: Manage events** | ![Manage events](docs/gatherwise%20Screenshot05.png) |
-| **Write with AI** | ![Write with AI](docs/gatherwise%20Screenshot06.png) |
-| **AI insights (Reports)** | ![AI insights](docs/gatherwise%20Screenshot07.png) |
-| **Participants list** | ![Participants](docs/gatherwise%20Screenshot08.png) |
-| **Admin: Users** | ![Users](docs/gatherwise%20Screenshot09.png) |
-| **Swagger API docs** | ![Swagger](docs/gatherwise%20Screenshot10.png) |
+| **Events page** | ![Events](docs/screenshots/screenshot-01.png) |
+| **AI chat assistant** | ![Chatbot](docs/screenshots/screenshot-02.png) |
+| **Login** | ![Login](docs/screenshots/screenshot-03.png) |
+| **Participant: My bookings** | ![My bookings](docs/screenshots/screenshot-04.png) |
+| **Organiser: Manage events** | ![Manage events](docs/screenshots/screenshot-05.png) |
+| **Write with AI** | ![Write with AI](docs/screenshots/screenshot-06.png) |
+| **AI insights (Reports)** | ![AI insights](docs/screenshots/screenshot-07.png) |
+| **Participants list** | ![Participants](docs/screenshots/screenshot-08.png) |
+| **Admin: Users** | ![Users](docs/screenshots/screenshot-09.png) |
+| **Swagger API docs** | ![Swagger](docs/screenshots/screenshot-10.png) |
