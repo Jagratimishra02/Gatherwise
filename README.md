@@ -171,3 +171,17 @@ The database tables are created automatically on first start.
 ## Screenshots
 
 Add your screenshots here (login, events, booking, organiser dashboard, reports, GitHub Actions run, Azure portal).
+## Screenshots
+
+| | |
+|---|---|
+| **Events page** | ![Events](docs/gatherwise%20Screenshot01.png) |
+| **AI chat assistant** | ![Chatbot](docs/gatherwise%20Screenshot02.png) |
+| **Login** | ![Login](docs/gatherwise%20Screenshot03.png) |
+| **Participant: My bookings** | ![My bookings](docs/gatherwise%20Screenshot04.png) |
+| **Organiser: Manage events** | ![Manage events](docs/gatherwise%20Screenshot05.png) |
+| **Write with AI** | ![Write with AI](docs/gatherwise%20Screenshot06.png) |
+| **AI insights (Reports)** | ![AI insights](docs/gatherwise%20Screenshot07.png) |
+| **Participants list** | ![Participants](docs/gatherwise%20Screenshot08.png) |
+| **Admin: Users** | ![Users](docs/gatherwise%20Screenshot09.png) |
+| **Swagger API docs** | ![Swagger](docs/gatherwise%20Screenshot10.png) |
