@@ -182,7 +182,7 @@ Add your screenshots here (login, events, booking, organiser dashboard, reports,
 | **Participant: My bookings** | ![My bookings](docs/screenshots/screenshot-04.png) |
 | **Organiser: Manage events** | ![Manage events](docs/screenshots/screenshot-05.png) |
 | **Write with AI** | ![Write with AI](docs/screenshots/screenshot-06.png) |
-| **AI insights (Reports)** | ![AI insights](docs/screenshots/screenshot-07.png) |
-| **Participants list** | ![Participants](docs/screenshots/screenshot-08.png) |
+| **Participants list** | ![Participants](docs/screenshots/screenshot-07.png) |
+| **AI insights (Reports)** | ![AI insights](docs/screenshots/screenshot-08.png) |
 | **Admin: Users** | ![Users](docs/screenshots/screenshot-09.png) |
 | **Swagger API docs** | ![Swagger](docs/screenshots/screenshot-10.png) |
