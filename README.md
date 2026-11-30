@@ -176,9 +176,9 @@ Add your screenshots here (login, events, booking, organiser dashboard, reports,
 
 | | |
 |---|---|
-| **Events page** | ![Login](docs/screenshots/screenshot-03.png) |
-| **AI chat assistant** | ![Chatbot](docs/screenshots/screenshot-02.png) |
 | **Login** | ![Events](docs/screenshots/screenshot-01.png) |
+| **AI chat assistant** | ![Chatbot](docs/screenshots/screenshot-02.png) |
+| **Events page** | ![Login](docs/screenshots/screenshot-03.png) |
 | **Participant: My bookings** | ![My bookings](docs/screenshots/screenshot-04.png) |
 | **Organiser: Manage events** | ![Manage events](docs/screenshots/screenshot-05.png) |
 | **Write with AI** | ![Write with AI](docs/screenshots/screenshot-06.png) |
