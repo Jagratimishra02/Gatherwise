@@ -11,7 +11,7 @@ env:
   DOTNET_VERSION: '8.0.x'
   API_PROJECT: src/Gatherwise.Api/Gatherwise.Api.csproj
   # TODO: replace with the exact name of your Azure App Service
-  AZURE_WEBAPP_NAME: AZURE_WEBAPP_NAME:gatherwise-jagrati
+  AZURE_WEBAPP_NAME: gatherwise-jagrati
 
 jobs:
   build-and-test:
