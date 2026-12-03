@@ -192,13 +192,12 @@ Hosted on **Azure App Service (Linux)** and deployed automatically by **GitHub A
 
 | | |
 |---|---|
-| **Live app on Azure** | ![Live events](docs/screenshots/azure-01-live-events) |
-| **AI chatbot (live)** | ![Chatbot](docs/screenshots/azure-02-live-chatbot) |
-| **Participant: My bookings (live)** | ![My bookings](docs/screenshots/azure-03-live-my-bookings) |
-| **Organiser: Write with AI (live)** | ![Write with AI](docs/screenshots/azure-04-live-write-with-ai) |
-| **AI insights (live)** | ![AI insights](docs/screenshots/azure-05-live-ai-insights) |
-| **Azure Web App (Running)** | ![Web App overview](docs/screenshots/azure-06-webapp-overview) |
-| **Azure resource group** | ![Resource group](docs/screenshots/azure-07-resource-group) |
-| **GitHub Actions: build, test, deploy** | ![Actions](docs/screenshots/azure-08-github-actions-success) |
-
+| **Live app on Azure** | ![Live events](docs/screenshots/azure-01-live-events.png) |
+| **AI chatbot (live)** | ![Chatbot](docs/screenshots/azure-02-live-chatbot.png) |
+| **Participant: My bookings (live)** | ![My bookings](docs/screenshots/azure-03-live-my-bookings.png) |
+| **Organiser: Write with AI (live)** | ![Write with AI](docs/screenshots/azure-04-live-write-with-ai.png) |
+| **AI insights (live)** | ![AI insights](docs/screenshots/azure-05-live-ai-insights.png) |
+| **Azure Web App (Running)** | ![Web App overview](docs/screenshots/azure-06-webapp-overview.png) |
+| **Azure resource group** | ![Resource group](docs/screenshots/azure-07-resource-group.png) |
+| **GitHub Actions: build, test, deploy** | ![Actions](docs/screenshots/azure-08-github-actions-success.png) |
 
