@@ -3,7 +3,7 @@
 Full-stack Event Management System built for the Wipro COE .NET Capstone.
 It replaces Excel/e-mail/Teams based registrations with a secure web application.
 
-**Live demo:** `https://<your-app-name>.azurewebsites.net` &nbsp;|&nbsp; **Swagger:** `/swagger`
+*Live demo:* [https://gatherwise-jagrati-fsh5hrh5e7hdc4g5.centralindia-01.azurewebsites.net](https://gatherwise-jagrati-fsh5hrh5e7hdc4g5.centralindia-01.azurewebsites.net) &nbsp;|&nbsp; *Swagger:* [/swagger](https://gatherwise-jagrati-fsh5hrh5e7hdc4g5.centralindia-01.azurewebsites.net/swagger)
 
 ## ✨ AI features (what makes Gatherwise different)
 
